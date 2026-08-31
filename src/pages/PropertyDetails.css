@@ -1,0 +1,514 @@
+.property-details-page {
+  background: #ffffff;
+}
+
+
+/* HERO */
+
+.details-hero {
+  height: 500px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.details-hero img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.details-overlay {
+  position: absolute;
+
+  left: 7%;
+  bottom: 55px;
+
+  color: white;
+
+  z-index: 2;
+}
+
+.details-hero::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      transparent 20%,
+      rgba(36, 18, 54, 0.85)
+    );
+}
+
+.details-overlay span {
+  display: inline-block;
+
+  padding: 7px 12px;
+
+  background: #7c3aed;
+
+  border-radius: 20px;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+.details-overlay h1 {
+  font-size: 50px;
+
+  margin: 15px 0 8px;
+}
+
+.details-overlay p {
+  color: #eee;
+
+  font-size: 14px;
+}
+
+
+/* CONTENT */
+
+.details-content {
+  padding: 90px 7%;
+
+  display: grid;
+
+  grid-template-columns: 1fr 350px;
+
+  gap: 70px;
+}
+
+
+/* TITLE */
+
+.details-title {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: end;
+
+  padding-bottom: 30px;
+
+  border-bottom: 1px solid #eee;
+}
+
+.details-title > div:first-child > span,
+.details-description > span,
+.property-highlights > span,
+.contact-property-card > span {
+  color: #7c3aed;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+}
+
+.details-title h2 {
+  color: #241236;
+
+  font-size: 32px;
+
+  margin: 10px 0 5px;
+}
+
+.details-title p {
+  color: #888;
+
+  font-size: 12px;
+}
+
+.details-price {
+  text-align: right;
+}
+
+.details-price small {
+  display: block;
+
+  color: #999;
+
+  font-size: 10px;
+
+  margin-bottom: 5px;
+}
+
+.details-price strong {
+  color: #6d28d9;
+
+  font-size: 22px;
+}
+
+
+/* FEATURES */
+
+.details-features {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  margin: 30px 0;
+
+  padding: 25px 0;
+
+  border-bottom: 1px solid #eee;
+}
+
+.details-features > div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  border-right: 1px solid #eee;
+
+  padding-left: 15px;
+}
+
+.details-features > div:first-child {
+  padding-left: 0;
+}
+
+.details-features > div:last-child {
+  border-right: none;
+}
+
+.details-features > div > span {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: #ede9fe;
+
+  font-size: 16px;
+}
+
+.details-features small {
+  display: block;
+
+  color: #999;
+
+  font-size: 9px;
+
+  margin-bottom: 4px;
+}
+
+.details-features strong {
+  color: #241236;
+
+  font-size: 12px;
+}
+
+
+/* DESCRIPTION */
+
+.details-description {
+  padding: 20px 0 40px;
+}
+
+.details-description h2 {
+  color: #241236;
+
+  font-size: 28px;
+
+  margin: 12px 0 18px;
+}
+
+.details-description p {
+  color: #777;
+
+  font-size: 13px;
+
+  line-height: 1.9;
+
+  max-width: 750px;
+}
+
+
+/* HIGHLIGHTS */
+
+.property-highlights {
+  padding-top: 10px;
+}
+
+.highlights-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 15px;
+
+  margin-top: 25px;
+}
+
+.highlights-grid div {
+  padding: 15px;
+
+  border-radius: 8px;
+
+  background: #faf8ff;
+
+  color: #555;
+
+  font-size: 12px;
+}
+
+
+/* SIDEBAR */
+
+.details-sidebar {
+  position: sticky;
+
+  top: 100px;
+
+  height: fit-content;
+}
+
+.contact-property-card {
+  padding: 35px;
+
+  border-radius: 15px;
+
+  background: #241236;
+
+  color: white;
+}
+
+.contact-property-card h3 {
+  font-size: 25px;
+
+  line-height: 1.3;
+
+  margin: 15px 0 10px;
+}
+
+.contact-property-card p {
+  color: #cfc7d8;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+
+  margin-bottom: 25px;
+}
+
+
+/* BUTTONS */
+
+.whatsapp-btn,
+.email-btn {
+  display: block;
+
+  text-align: center;
+
+  padding: 13px;
+
+  border-radius: 7px;
+
+  text-decoration: none;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  margin-top: 10px;
+}
+
+.whatsapp-btn {
+  background: #7c3aed;
+
+  color: white;
+}
+
+.email-btn {
+  background: white;
+
+  color: #241236;
+}
+
+
+/* BACK */
+
+.back-properties {
+  padding: 25px 0;
+
+  text-align: center;
+}
+
+.back-properties a {
+  color: #6d28d9;
+
+  text-decoration: none;
+
+  font-size: 11px;
+
+  font-weight: 700;
+}
+
+
+/* CTA */
+
+.details-cta {
+  padding: 90px 7%;
+
+  text-align: center;
+
+  background: #faf8ff;
+}
+
+.details-cta h2 {
+  color: #241236;
+
+  font-size: 36px;
+
+  margin: 0 0 10px;
+}
+
+.details-cta p {
+  color: #777;
+
+  font-size: 13px;
+}
+
+.details-cta a {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  padding: 14px 22px;
+
+  border-radius: 7px;
+
+  background: #6d28d9;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 11px;
+
+  font-weight: 700;
+}
+
+
+/* NOT FOUND */
+
+.property-not-found {
+  min-height: 60vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.property-not-found h1 {
+  color: #241236;
+}
+
+.property-not-found p {
+  color: #777;
+}
+
+.property-not-found a {
+  margin-top: 15px;
+
+  padding: 13px 20px;
+
+  background: #6d28d9;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 7px;
+
+  font-size: 12px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .details-content {
+    grid-template-columns: 1fr;
+  }
+
+  .details-sidebar {
+    position: static;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  .details-hero {
+    height: 400px;
+  }
+
+  .details-overlay {
+    left: 5%;
+    bottom: 35px;
+  }
+
+  .details-overlay h1 {
+    font-size: 35px;
+  }
+
+  .details-content {
+    padding: 60px 5%;
+  }
+
+  .details-title {
+    display: block;
+  }
+
+  .details-price {
+    text-align: left;
+
+    margin-top: 20px;
+  }
+
+  .details-features {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+  }
+
+  .details-features > div {
+    border-right: none;
+
+    padding-left: 0;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-property-card {
+    padding: 28px 22px;
+  }
+
+}
